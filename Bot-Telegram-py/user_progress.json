@@ -1,0 +1,32 @@
+{
+  "1502373013": {
+    "step": "waiting_payment",
+    "payload": {
+      "request": ".",
+      "client_tz": "МСК (UTC+3)",
+      "slot": "12.03 12:00",
+      "payment_method": "stars",
+      "service_code": "svc_50",
+      "service": "Вводная сессия 60 мин",
+      "stars_amount": 1,
+      "invoice_payload": "booking:svc_50"
+    },
+    "updated_at": "2026-03-10T04:43:19+03:00"
+  },
+  "869663521": {
+    "step": "timezone",
+    "payload": {
+      "service_code": "svc_50",
+      "service": "Вводная сессия 60 мин",
+      "stars_amount": 1,
+      "invoice_payload": "booking:svc_50",
+      "paid": false,
+      "name": ".",
+      "request": "Z",
+      "client_tz": "Dubai (UTC+4)",
+      "slot": "16.03 16:00",
+      "payment_method": "card_manual"
+    },
+    "updated_at": "2026-03-11T21:40:10+03:00"
+  }
+}

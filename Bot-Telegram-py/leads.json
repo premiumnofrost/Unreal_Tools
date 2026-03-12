@@ -1,0 +1,64 @@
+[
+  {
+    "ts": "2026-03-10T03:54:01+03:00",
+    "name": "Я",
+    "request": "Я",
+    "client_tz": "МСК (UTC+3)",
+    "service": "Вводная сессия 90 мин",
+    "slot": "12.03 16:00",
+    "payment_method": "stars",
+    "tg_username": "consideration_and_kindness",
+    "tg_id": 869663521,
+    "reminded_1h": false
+  },
+  {
+    "ts": "2026-03-10T04:46:11+03:00",
+    "name": "Валентина",
+    "request": "Создано Амиром вручную",
+    "client_tz": "Europe/Moscow",
+    "service": "Вводная сессия 60 мин",
+    "slot": "12.03 20:00",
+    "payment_method": "admin_manual",
+    "tg_username": null,
+    "tg_id": null,
+    "created_by_admin": true,
+    "reminded_1h": false
+  },
+  {
+    "ts": "2026-03-11T21:02:00+03:00",
+    "name": "квп",
+    "request": "вкп",
+    "client_tz": "MSK (UTC+3)",
+    "service": "Вводная сессия 60 мин",
+    "slot": "12.03 12:00",
+    "payment_method": "stars",
+    "tg_username": "PremNoFrost",
+    "tg_id": 1098310590,
+    "reminded_1h": false
+  },
+  {
+    "ts": "2026-03-11T21:22:21+03:00",
+    "name": "sda",
+    "request": "adw",
+    "client_tz": "MSK (UTC+3)",
+    "service": "Вводная сессия 60 мин",
+    "slot": "13.03 12:00",
+    "payment_method": "stars",
+    "tg_username": "PremNoFrost",
+    "tg_id": 1098310590,
+    "reminded_1h": false
+  },
+  {
+    "ts": "2026-03-11T21:24:59+03:00",
+    "name": "Андрей",
+    "request": "Created by admin",
+    "client_tz": "Europe/Moscow",
+    "service": "Intro session 60 min",
+    "slot": "12.03 13:00",
+    "payment_method": "admin_manual",
+    "tg_username": null,
+    "tg_id": null,
+    "created_by_admin": true,
+    "reminded_1h": false
+  }
+]
