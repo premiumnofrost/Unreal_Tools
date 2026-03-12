@@ -1,9 +1,10 @@
 UE Vehicle Validator
 
-Python tool for Unreal Engine used to validate vehicle assets
-against project pipeline rules.
+Python pipeline tool for Unreal Engine used to validate vehicle assets
+against project pipeline rules before integration.
 
-Video exmaple: https://www.youtube.com/watch?v=gVWepQuzJlE
+Video example:
+https://www.youtube.com/watch?v=gVWepQuzJlE
 
 Checks:
 - folder structure
@@ -13,7 +14,9 @@ Checks:
 - textures
 - PhysicsAsset collisions
 
-Outputs:
-HTML and JSON validation report.
+Output:
+HTML and JSON validation reports with detected issues.
 
-Used to reduce manual QA for vehicle assets.
+Purpose:
+Automates asset QA and reduces manual validation work
+for vehicle content pipelines.
